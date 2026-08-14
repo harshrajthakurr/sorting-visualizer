@@ -2,7 +2,7 @@
     display: flex;
     justify-content: center;
     align-items: flex-end;
-    height: 400px;
+    height: 450px;
     margin-top: 20px;
   }
   .controls-container {
@@ -14,10 +14,10 @@
   .bar {
     margin: 0 5px;
     width: 30px;
-    background-color: #4da2e3;
+    background-color: #5fb8fd;
     border-radius: 10px;
-    box-shadow: 5px 5px 15px #b3b3b3, -5px -5px 15px #ffffff;
-    transition: height 0.2s, background-color 0.2s;
+    //box-shadow: 5px 5px 15px #b3b3b3, -5px -5px 15px #ffffff;
+    //transition: height 0.2s, background-color 0.2s;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -35,25 +35,25 @@
     background-color: #8fd19e;
   }
   .bar.blue {
-    background-color: #607fc7;
+    background-color: #6c92e8;
   }
   .neu-button {
-    background-color: #5b90b9;
+    background-color: #ecf0f3;
     border: none;
     border-radius: 12px;
-    padding: 10px 20px;
-    font-size: 14px;
+    padding: 15px 30px;
+    font-size: 16px;
     font-weight: bold;
     color: #333;
     cursor: pointer;
-    box-shadow: 5px 5px 15px #b3b3b3, -5px -5px 15px #ffffff;
+    //box-shadow: 5px 5px 15px #b3b3b3, -5px -5px 15px #ffffff;
     transition: all 0.3s ease;
   }
   .neu-button:hover {
-    box-shadow: 3px 3px 10px #b3b3b3, -3px -3px 10px #ffffff;
+    //box-shadow: 3px 3px 10px #b3b3b3, -3px -3px 10px #ffffff;
   }
   .neu-button:active {
-    box-shadow: inset 5px 5px 15px #b3b3b3, inset -5px -5px 15px #ffffff;
+    //box-shadow: inset 5px 5px 15px #b3b3b3, inset -5px -5px 15px #ffffff;
   }
   .neu-button:focus {
     outline: none;
@@ -64,7 +64,7 @@
     background-color: #ecf0f3;
     border: none;
     border-radius: 15px;
-    box-shadow: 5px 5px 15px #b3b3b3, -5px -5px 15px #ffffff;
+    //box-shadow: 5px 5px 15px #b3b3b3, -5px -5px 15px #ffffff;
     appearance: none;
     outline: none;
     font-size: 16px;
@@ -84,7 +84,7 @@
     pointer-events: none;
   }
   .neumorphism-dropdown:hover {
-    box-shadow: 3px 3px 10px #b3b3b3, -3px -3px 10px #ffffff;
+    //box-shadow: 3px 3px 10px #b3b3b3, -3px -3px 10px #ffffff;
   }
   .neumorphism-dropdown:focus {
     box-shadow: inset 5px 5px 15px #b3b3b3, inset -5px -5px 15px #ffffff;
@@ -94,6 +94,12 @@
     background-color: #ecf0f3;
     border-radius: 10px;
     box-shadow: 3px 3px 10px #b3b3b3, -3px -3px 10px #ffffff;
+  }
+  #speed-label {
+    margin-right: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #617fed;
   }
   .speedControl {
     margin-top: 14px;
@@ -113,12 +119,12 @@
     border-radius: 15px;
     background-color: #ecf0f3;
     border: none;
-    box-shadow: inset 5px 5px 10px #b3b3b3, inset -5px -5px 10px #ffffff;
+    //box-shadow: inset 5px 5px 10px #b3b3b3, inset -5px -5px 10px #ffffff;
     outline: none;
     transition: all 0.3s ease;
   }
   .neumorphic-input:focus {
-    box-shadow: inset 2px 2px 5px #b3b3b3, inset -2px -2px 5px #ffffff, 5px 5px 15px rgba(0, 0, 0, 0.2);
+    //box-shadow: inset 2px 2px 5px #b3b3b3, inset -2px -2px 5px #ffffff, 5px 5px 15px rgba(0, 0, 0, 0.2);
   }
   .neumorphic-input::placeholder {
     color: #999999;
@@ -138,7 +144,7 @@
     align-items: center;
     font-size: 16px;
     color: #333;
-    box-shadow: 5px 5px 10px #b3b3b3, -5px -5px 10px #ffffff;
+    //box-shadow: 5px 5px 10px #b3b3b3, -5px -5px 10px #ffffff;
     transition: box-shadow 0.3s ease;
   }
   .info-icon-wrapper:hover .info-icon {
